@@ -1,0 +1,2 @@
+edge_uid,raw_edge_id,:TYPE,:START_ID,source_name,source_identifier,:END_ID,target_name,target_identifier,pmid_list,preprint_list,edge_sources
+REL_5625277,5625277,DECREASEDIN_PdD,PRT_26886204,IL3_HUMAN,P08700,DIS_150122,COVID-19,DOID:0080600,[],['https://doi.org/10.1101/2020.06.23.20137596'],

@@ -1,0 +1,6 @@
+:ID,raw_id,neo4j_root,identifier,name,source,mesh_list,omim_list,linkout,:LABEL
+DIS_150122,150122,1,DOID:0080600,COVID-19,Disease Ontology,D000086382,,"<a href=https://staging.knowwheregraph.org/browse/#kwgr:topic.DOID0080600 target=""_blank"">kwgr:topic.DOID0080600</a>",Disease
+DIS_152877,152877,0,DOID:0080599,Coronavirus infectious disease,Disease Ontology,,,"<a href=https://staging.knowwheregraph.org/browse/#kwgr:topic.DOID0080599 target=""_blank"">kwgr:topic.DOID0080599</a>",Disease
+DIS_142907,142907,0,DOID:0081012,critical COVID-19,Disease Ontology,,,"<a href=https://staging.knowwheregraph.org/browse/#kwgr:topic.DOID0081012 target=""_blank"">kwgr:topic.DOID0081012</a>",Disease
+DIS_144658,144658,0,DOID:0081014,non-severe COVID-19,Disease Ontology,,,"<a href=https://staging.knowwheregraph.org/browse/#kwgr:topic.DOID0081014 target=""_blank"">kwgr:topic.DOID0081014</a>",Disease
+DIS_150489,150489,0,DOID:0081013,severe COVID-19,Disease Ontology,,,"<a href=https://staging.knowwheregraph.org/browse/#kwgr:topic.DOID0081013 target=""_blank"">kwgr:topic.DOID0081013</a>",Disease

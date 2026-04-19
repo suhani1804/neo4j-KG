@@ -1,0 +1,178 @@
+:ID,raw_id,neo4j_root,identifier,name,type,iso3,sources,:LABEL
+LOC_29639765,29639765,0,AF,Afghanistan,Country,AFG,GeoNames,Location
+LOC_29639717,29639717,0,AL,Albania,Country,ALB,GeoNames,Location
+LOC_29639613,29639613,0,DZ,Algeria,Country,DZA,GeoNames,Location
+LOC_29639595,29639595,0,AS,American Samoa,Country,ASM,GeoNames,Location
+LOC_29639574,29639574,0,AD,Andorra,Country,AND,GeoNames,Location
+LOC_29639609,29639609,0,AO,Angola,Country,AGO,GeoNames,Location
+LOC_29639751,29639751,0,AG,Antigua and Barbuda,Country,ATG,GeoNames,Location
+LOC_29639564,29639564,0,AR,Argentina,Country,ARG,GeoNames,Location
+LOC_29639742,29639742,0,AM,Armenia,Country,ARM,GeoNames,Location
+LOC_29639668,29639668,0,AU,Australia,Country,AUS,GeoNames,Location
+LOC_29639535,29639535,0,AT,Austria,Country,AUT,GeoNames,Location
+LOC_29639731,29639731,0,AZ,Azerbaijan,Country,AZE,GeoNames,Location
+LOC_29639576,29639576,0,BS,Bahamas,Country,BHS,GeoNames,Location
+LOC_29639540,29639540,0,BH,Bahrain,Country,BHR,GeoNames,Location
+LOC_29639778,29639778,0,BD,Bangladesh,Country,BGD,GeoNames,Location
+LOC_29639675,29639675,0,BB,Barbados,Country,BRB,GeoNames,Location
+LOC_29639624,29639624,0,BY,Belarus,Country,BLR,GeoNames,Location
+LOC_29639761,29639761,0,BE,Belgium,Country,BEL,GeoNames,Location
+LOC_29639610,29639610,0,BZ,Belize,Country,BLZ,GeoNames,Location
+LOC_29639688,29639688,0,BM,Bermuda,Country,BMU,GeoNames,Location
+LOC_29639603,29639603,0,BT,Bhutan,Country,BTN,GeoNames,Location
+LOC_29639777,29639777,0,BO,Bolivia,Country,BOL,GeoNames,Location
+LOC_29639598,29639598,0,BA,Bosnia and Herzegovina,Country,BIH,GeoNames,Location
+LOC_29639703,29639703,0,BW,Botswana,Country,BWA,GeoNames,Location
+LOC_29639638,29639638,0,BR,Brazil,Country,BRA,GeoNames,Location
+LOC_29639667,29639667,0,BG,Bulgaria,Country,BGR,GeoNames,Location
+LOC_29639616,29639616,0,BF,Burkina Faso,Country,BFA,GeoNames,Location
+LOC_29639641,29639641,0,BI,Burundi,Country,BDI,GeoNames,Location
+LOC_29639571,29639571,0,CV,Cabo Verde,Country,CPV,GeoNames,Location
+LOC_29639696,29639696,0,KH,Cambodia,Country,KHM,GeoNames,Location
+LOC_29639686,29639686,0,CM,Cameroon,Country,CMR,GeoNames,Location
+LOC_29639770,29639770,0,CA,Canada,Country,CAN,GeoNames,Location
+LOC_29639532,29639532,0,CF,Central African Republic,Country,CAF,GeoNames,Location
+LOC_29639575,29639575,0,TD,Chad,Country,TCD,GeoNames,Location
+LOC_29639628,29639628,0,CL,Chile,Country,CHL,GeoNames,Location
+LOC_29639677,29639677,0,CN,China,Country,CHN,GeoNames,Location
+LOC_29639636,29639636,0,CO,Colombia,Country,COL,GeoNames,Location
+LOC_29639614,29639614,0,KM,Comoros,Country,COM,GeoNames,Location
+LOC_29639634,29639634,0,CK,Cook Islands,Country,COK,GeoNames,Location
+LOC_29639692,29639692,0,CR,Costa Rica,Country,CRI,GeoNames,Location
+LOC_29639728,29639728,0,HR,Croatia,Country,HRV,GeoNames,Location
+LOC_29639768,29639768,0,CU,Cuba,Country,CUB,GeoNames,Location
+LOC_29639660,29639660,0,CY,Cyprus,Country,CYP,GeoNames,Location
+LOC_29639697,29639697,0,CD,Democratic Republic of the Congo,Country,COD,GeoNames,Location
+LOC_29639749,29639749,0,DK,Denmark,Country,DNK,GeoNames,Location
+LOC_29639557,29639557,0,DJ,Djibouti,Country,DJI,GeoNames,Location
+LOC_29639650,29639650,0,DM,Dominica,Country,DMA,GeoNames,Location
+LOC_29639601,29639601,0,EC,Ecuador,Country,ECU,GeoNames,Location
+LOC_29639584,29639584,0,EG,Egypt,Country,EGY,GeoNames,Location
+LOC_29639682,29639682,0,SV,El Salvador,Country,SLV,GeoNames,Location
+LOC_29639683,29639683,0,GQ,Equatorial Guinea,Country,GNQ,GeoNames,Location
+LOC_29639586,29639586,0,ER,Eritrea,Country,ERI,GeoNames,Location
+LOC_29639766,29639766,0,EE,Estonia,Country,EST,GeoNames,Location
+LOC_29639707,29639707,0,SZ,Eswatini,Country,SWZ,GeoNames,Location
+LOC_29639619,29639619,0,ET,Ethiopia,Country,ETH,GeoNames,Location
+LOC_29639646,29639646,0,FJ,Fiji,Country,FJI,GeoNames,Location
+LOC_29639740,29639740,0,FI,Finland,Country,FIN,GeoNames,Location
+LOC_29639748,29639748,0,FR,France,Country,FRA,GeoNames,Location
+LOC_29639560,29639560,0,GM,Gambia,Country,GMB,GeoNames,Location
+LOC_29639656,29639656,0,GE,Georgia,Country,GEO,GeoNames,Location
+LOC_29639625,29639625,0,DE,Germany,Country,DEU,GeoNames,Location
+LOC_29639597,29639597,0,GH,Ghana,Country,GHA,GeoNames,Location
+LOC_29639672,29639672,0,GL,Greenland,Country,GRL,GeoNames,Location
+LOC_29639604,29639604,0,GD,Grenada,Country,GRD,GeoNames,Location
+LOC_29639588,29639588,0,GU,Guam,Country,GUM,GeoNames,Location
+LOC_29639630,29639630,0,GT,Guatemala,Country,GTM,GeoNames,Location
+LOC_29639705,29639705,0,GN,Guinea,Country,GIN,GeoNames,Location
+LOC_29639671,29639671,0,GW,Guinea-Bissau,Country,GNB,GeoNames,Location
+LOC_29639631,29639631,0,GY,Guyana,Country,GUY,GeoNames,Location
+LOC_29639600,29639600,0,HT,Haiti,Country,HTI,GeoNames,Location
+LOC_29639611,29639611,0,HN,Honduras,Country,HND,GeoNames,Location
+LOC_29639545,29639545,0,HU,Hungary,Country,HUN,GeoNames,Location
+LOC_29639750,29639750,0,IS,Iceland,Country,ISL,GeoNames,Location
+LOC_29639585,29639585,0,IN,India,Country,IND,GeoNames,Location
+LOC_29639739,29639739,0,ID,Indonesia,Country,IDN,GeoNames,Location
+LOC_29639590,29639590,0,IR,Iran,Country,IRN,GeoNames,Location
+LOC_29639537,29639537,0,IQ,Iraq,Country,IRQ,GeoNames,Location
+LOC_29639674,29639674,0,IE,Ireland,Country,IRL,GeoNames,Location
+LOC_29639632,29639632,0,IL,Israel,Country,ISR,GeoNames,Location
+LOC_29639538,29639538,0,IT,Italy,Country,ITA,GeoNames,Location
+LOC_29639695,29639695,0,JM,Jamaica,Country,JAM,GeoNames,Location
+LOC_29639746,29639746,0,JP,Japan,Country,JPN,GeoNames,Location
+LOC_29639711,29639711,0,JO,Jordan,Country,JOR,GeoNames,Location
+LOC_29639556,29639556,0,KZ,Kazakhstan,Country,KAZ,GeoNames,Location
+LOC_29639662,29639662,0,KE,Kenya,Country,KEN,GeoNames,Location
+LOC_29639651,29639651,0,KI,Kiribati,Country,KIR,GeoNames,Location
+LOC_29639615,29639615,0,KW,Kuwait,Country,KWT,GeoNames,Location
+LOC_29639719,29639719,0,LV,Latvia,Country,LVA,GeoNames,Location
+LOC_29639531,29639531,0,LS,Lesotho,Country,LSO,GeoNames,Location
+LOC_29639618,29639618,0,LR,Liberia,Country,LBR,GeoNames,Location
+LOC_29639635,29639635,0,LY,Libya,Country,LBY,GeoNames,Location
+LOC_29639669,29639669,0,LT,Lithuania,Country,LTU,GeoNames,Location
+LOC_29639734,29639734,0,LU,Luxembourg,Country,LUX,GeoNames,Location
+LOC_29639738,29639738,0,MG,Madagascar,Country,MDG,GeoNames,Location
+LOC_29639737,29639737,0,MW,Malawi,Country,MWI,GeoNames,Location
+LOC_29639649,29639649,0,MY,Malaysia,Country,MYS,GeoNames,Location
+LOC_29639698,29639698,0,MV,Maldives,Country,MDV,GeoNames,Location
+LOC_29639712,29639712,0,ML,Mali,Country,MLI,GeoNames,Location
+LOC_29639566,29639566,0,MT,Malta,Country,MLT,GeoNames,Location
+LOC_29639701,29639701,0,MH,Marshall Islands,Country,MHL,GeoNames,Location
+LOC_29639706,29639706,0,MR,Mauritania,Country,MRT,GeoNames,Location
+LOC_29639626,29639626,0,MU,Mauritius,Country,MUS,GeoNames,Location
+LOC_29639735,29639735,0,FM,Micronesia,Country,FSM,GeoNames,Location
+LOC_29639776,29639776,0,MD,Moldova,Country,MDA,GeoNames,Location
+LOC_29639549,29639549,0,MN,Mongolia,Country,MNG,GeoNames,Location
+LOC_29639579,29639579,0,ME,Montenegro,Country,MNE,GeoNames,Location
+LOC_29639652,29639652,0,MA,Morocco,Country,MAR,GeoNames,Location
+LOC_29639760,29639760,0,MZ,Mozambique,Country,MOZ,GeoNames,Location
+LOC_29639730,29639730,0,NR,Nauru,Country,NRU,GeoNames,Location
+LOC_29639644,29639644,0,NP,Nepal,Country,NPL,GeoNames,Location
+LOC_29639561,29639561,0,NZ,New Zealand,Country,NZL,GeoNames,Location
+LOC_29639530,29639530,0,NI,Nicaragua,Country,NIC,GeoNames,Location
+LOC_29639567,29639567,0,NG,Nigeria,Country,NGA,GeoNames,Location
+LOC_29639658,29639658,0,NU,Niue,Country,NIU,GeoNames,Location
+LOC_29639693,29639693,0,MK,North Macedonia,Country,MKD,GeoNames,Location
+LOC_29639629,29639629,0,MP,Northern Mariana Islands,Country,MNP,GeoNames,Location
+LOC_29639591,29639591,0,NO,Norway,Country,NOR,GeoNames,Location
+LOC_29639654,29639654,0,OM,Oman,Country,OMN,GeoNames,Location
+LOC_29639773,29639773,0,PK,Pakistan,Country,PAK,GeoNames,Location
+LOC_29639708,29639708,0,PW,Palau,Country,PLW,GeoNames,Location
+LOC_29639553,29639553,0,PA,Panama,Country,PAN,GeoNames,Location
+LOC_29639779,29639779,0,PG,Papua New Guinea,Country,PNG,GeoNames,Location
+LOC_29639772,29639772,0,PY,Paraguay,Country,PRY,GeoNames,Location
+LOC_29639534,29639534,0,PE,Peru,Country,PER,GeoNames,Location
+LOC_29639713,29639713,0,PH,Philippines,Country,PHL,GeoNames,Location
+LOC_29639602,29639602,0,PL,Poland,Country,POL,GeoNames,Location
+LOC_29639622,29639622,0,PR,Puerto Rico,Country,PRI,GeoNames,Location
+LOC_29639587,29639587,0,QA,Qatar,Country,QAT,GeoNames,Location
+LOC_29639694,29639694,0,CG,Republic of the Congo,Country,COG,GeoNames,Location
+LOC_29639596,29639596,0,RO,Romania,Country,ROU,GeoNames,Location
+LOC_29639606,29639606,0,RU,Russia,Country,RUS,GeoNames,Location
+LOC_29639752,29639752,0,RW,Rwanda,Country,RWA,GeoNames,Location
+LOC_29639543,29639543,0,KN,Saint Kitts and Nevis,Country,KNA,GeoNames,Location
+LOC_29639612,29639612,0,LC,Saint Lucia,Country,LCA,GeoNames,Location
+LOC_29639762,29639762,0,VC,Saint Vincent and the Grenadines,Country,VCT,GeoNames,Location
+LOC_29639702,29639702,0,WS,Samoa,Country,WSM,GeoNames,Location
+LOC_29639744,29639744,0,SM,San Marino,Country,SMR,GeoNames,Location
+LOC_29639664,29639664,0,SA,Saudi Arabia,Country,SAU,GeoNames,Location
+LOC_29639643,29639643,0,SN,Senegal,Country,SEN,GeoNames,Location
+LOC_29639691,29639691,0,RS,Serbia,Country,SRB,GeoNames,Location
+LOC_29639620,29639620,0,SC,Seychelles,Country,SYC,GeoNames,Location
+LOC_29639726,29639726,0,SL,Sierra Leone,Country,SLE,GeoNames,Location
+LOC_29639714,29639714,0,SG,Singapore,Country,SGP,GeoNames,Location
+LOC_29639607,29639607,0,SI,Slovenia,Country,SVN,GeoNames,Location
+LOC_29639580,29639580,0,SB,Solomon Islands,Country,SLB,GeoNames,Location
+LOC_29639700,29639700,0,SO,Somalia,Country,SOM,GeoNames,Location
+LOC_29639764,29639764,0,ZA,South Africa,Country,ZAF,GeoNames,Location
+LOC_29639679,29639679,0,SS,South Sudan,Country,SSD,GeoNames,Location
+LOC_29639758,29639758,0,ES,Spain,Country,ESP,GeoNames,Location
+LOC_29639642,29639642,0,SD,Sudan,Country,SDN,GeoNames,Location
+LOC_29639732,29639732,0,SR,Suriname,Country,SUR,GeoNames,Location
+LOC_29639547,29639547,0,SE,Sweden,Country,SWE,GeoNames,Location
+LOC_29639637,29639637,0,TW,Taiwan,Country,TWN,GeoNames,Location
+LOC_29639690,29639690,0,TJ,Tajikistan,Country,TJK,GeoNames,Location
+LOC_29639747,29639747,0,TZ,Tanzania,Country,TZA,GeoNames,Location
+LOC_29639593,29639593,0,TH,Thailand,Country,THA,GeoNames,Location
+LOC_29639774,29639774,0,NL,The Netherlands,Country,NLD,GeoNames,Location
+LOC_29639741,29639741,0,TL,Timor Leste,Country,TLS,GeoNames,Location
+LOC_29639666,29639666,0,TK,Tokelau,Country,TKL,GeoNames,Location
+LOC_29639670,29639670,0,TO,Tonga,Country,TON,GeoNames,Location
+LOC_29639655,29639655,0,TT,Trinidad and Tobago,Country,TTO,GeoNames,Location
+LOC_29639759,29639759,0,TN,Tunisia,Country,TUN,GeoNames,Location
+LOC_29639627,29639627,0,TR,Turkey,Country,TUR,GeoNames,Location
+LOC_29639724,29639724,0,TM,Turkmenistan,Country,TKM,GeoNames,Location
+LOC_29639680,29639680,0,TV,Tuvalu,Country,TUV,GeoNames,Location
+LOC_29639729,29639729,0,VI,U.S. Virgin Islands,Country,VIR,GeoNames,Location
+LOC_29639665,29639665,0,UG,Uganda,Country,UGA,GeoNames,Location
+LOC_29639621,29639621,0,UA,Ukraine,Country,UKR,GeoNames,Location
+LOC_29639565,29639565,0,AE,United Arab Emirates,Country,ARE,GeoNames,Location
+LOC_29572948,29572948,0,US,United States of America,Country,USA,UnitedStatesZipcode_database,Location
+LOC_29639756,29639756,0,UY,Uruguay,Country,URY,GeoNames,Location
+LOC_29639599,29639599,0,UZ,Uzbekistan,Country,UZB,GeoNames,Location
+LOC_29639568,29639568,0,VU,Vanuatu,Country,VUT,GeoNames,Location
+LOC_29639681,29639681,0,VE,Venezuela,Country,VEN,GeoNames,Location
+LOC_29639569,29639569,0,YE,Yemen,Country,YEM,GeoNames,Location
+LOC_29639542,29639542,0,ZM,Zambia,Country,ZMB,GeoNames,Location
+LOC_29639589,29639589,0,ZW,Zimbabwe,Country,ZWE,GeoNames,Location

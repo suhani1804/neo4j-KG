@@ -1,0 +1,34 @@
+{
+  "node_files": [
+    "compound.csv",
+    "disease.csv",
+    "gene.csv",
+    "location.csv",
+    "protein.csv"
+  ],
+  "relationship_files": [
+    "associates_dag.csv",
+    "decreasedin_pdd.csv",
+    "in_clinical_trials_for_cictd.csv",
+    "increasedin_pid.csv",
+    "isa_did.csv",
+    "mentioned_clinical_trials_for_c.csv",
+    "prevalence_dpl.csv",
+    "treats_ctd.csv"
+  ],
+  "row_counts": {
+    "nodes/disease.csv": 5,
+    "nodes/compound.csv": 490,
+    "nodes/gene.csv": 161,
+    "nodes/protein.csv": 346,
+    "nodes/location.csv": 177,
+    "relationships/isa_did.csv": 4,
+    "relationships/treats_ctd.csv": 109,
+    "relationships/associates_dag.csv": 161,
+    "relationships/increasedin_pid.csv": 346,
+    "relationships/decreasedin_pdd.csv": 1,
+    "relationships/prevalence_dpl.csv": 178,
+    "relationships/mentioned_clinical_trials_for_c.csv": 216,
+    "relationships/in_clinical_trials_for_cictd.csv": 345
+  }
+}
